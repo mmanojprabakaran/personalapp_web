@@ -1,0 +1,14 @@
+# User-uploaded files
+uploads/**
+!uploads/**/
+!uploads/.gitkeep
+!uploads/**/.gitkeep
+
+# Local backups
+*.backup
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
