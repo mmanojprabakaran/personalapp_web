@@ -4,8 +4,11 @@ uploads/**
 !uploads/.gitkeep
 !uploads/**/.gitkeep
 
-# Local backups
+# Local backups and real database dumps
 *.backup
+personal_app.sql
+personal_app.local.sql
+*.local.sql
 
 # OS / editor
 Thumbs.db
